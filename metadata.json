@@ -1,0 +1,6 @@
+{
+  "name": "Lavandería ARNY — Huaraz",
+  "description": "Lavandería ARNY en Independencia y Huaraz: lavado al agua, al seco, planchado, edredones, cortinas y delivery gratis desde S/ 25.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
